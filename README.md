@@ -10,6 +10,8 @@
 
 - 👨‍💻 My Portfolio  🌐https://sanjay.indiacybercafe.com/
 
+- 🎬 Built a [YouTube Clone](https://github.com/sanjay-devo/youtube_clone) while learning HTML and CSS, using JavaScript for application logic and Firebase Realtime Database as the backend. [Live Demo](https://sanjay-devo.github.io/youtube_clone/)
+
 - 🔭 I’m currently working on **India Cyber Cafe Company**
 
 - 🌱 I’m currently learning **'Java and Modern CSS'**
