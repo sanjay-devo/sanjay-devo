@@ -14,7 +14,7 @@
 
 - 🔭 I’m currently working on **India Cyber Cafe Company**
 
-- 🌱 I’m currently learning **'Java and Modern CSS'**
+- 🌱 I learned the fundamentals of C and C++ and solved 70+ DSA problems in my first semester and I am preparing to learn Java
 
 - 💬 Ask me about **'Android , Web , Node.js'**
 
